@@ -13,4 +13,4 @@ cd RLinf-kunlun-recipe
 ## OpenPI π₀.₅ recipes
 
 - [RoboDojo evaluation with XPU inference and GPU simulation](evaluations/robodojo/README.md)
-- [Joint PPO training on LIBERO-Spatial and RoboDojo with 16 XPUs](embodiment/pi/libero_robodojo_ppo_pi05_16xpu.md)
+- [Joint PPO training on LIBERO-Spatial and RoboDojo with 16 XPUs](embodiment/pi/Multi-Env-Training.md)
