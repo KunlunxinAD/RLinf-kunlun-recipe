@@ -9,3 +9,8 @@ git clone https://github.com/KunlunxinAD/RLinf-kunlun-recipe.git
 cd RLinf-kunlun-recipe
 # Follow the README for the model you plan to run to set up the environment and start training.
 ```
+
+## OpenPI π₀.₅ recipes
+
+- [RoboDojo evaluation with XPU inference and GPU simulation](evaluations/robodojo/README.md)
+- [Joint PPO training on LIBERO-Spatial and RoboDojo with 16 XPUs](embodiment/pi/Multi-Env-Training.md)
